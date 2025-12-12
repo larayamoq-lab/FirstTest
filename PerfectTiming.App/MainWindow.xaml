@@ -1,0 +1,16 @@
+<Window x:Class="PerfectTiming.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Perfect Timing" Height="200" Width="400">
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center">
+            <TextBlock Text="Кнопка \"Готово\" блокируется при наличии папки .locks" 
+                       TextWrapping="Wrap" Margin="0 0 0 12"/>
+            <Button x:Name="ReadyButton"
+                    Content="Готово"
+                    Width="100"
+                    Height="32"
+                    Click="OnReadyClick"/>
+        </StackPanel>
+    </Grid>
+</Window>
